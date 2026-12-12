@@ -29,3 +29,4 @@ date_utc,main_commit,strategy,winner,player_shots,player_hits,player_accuracy_pc
 2026-12-09 13:20,10589af,mixed,computer,43,15,34.9,18,25,43,17,39.5,1,0,32.8,¡PERDISTE!,none
 2026-12-10 13:20,10589af,mixed,player,58,17,29.3,30,28,57,16,28.1,0,1,42.9,¡GANASTE!,none
 2026-12-11 13:20,10589af,mixed,player,51,17,33.3,23,28,50,15,30.0,0,1,38.2,¡GANASTE!,none
+2026-12-12 13:20,10589af,mixed,computer,43,12,27.9,28,15,43,17,39.5,2,0,32.4,¡PERDISTE!,none
